@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jannos Anthon Y. Mastelero | Curriculum Vitae</title>
+  <meta name="description" content="Curriculum Vitae of Jannos Anthon Y. Mastelero, aspiring web developer." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,600;0,800;1,600;1,800&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,600;0,800;1,600;1,800&display=swap" rel="stylesheet" /></noscript>
+  <link rel="preload" as="image" href="photo.jpg" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="cursor.css" />
+</head>
+<body>
+  <!-- ===== Page decoration ===== -->
+  <div class="progress" id="progress"></div>
+  <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+  <!-- Roller coaster track: the cart rides it as you scroll -->
+  <svg id="coaster" aria-hidden="true"><path id="c-ties"/><path id="c-rail2"/><path id="c-rail"/>
+    <g id="c-cart"><rect x="-9" y="-14" width="18" height="28" rx="6" fill="#f5c76b"/><rect x="-6" y="-9" width="12" height="9" rx="3" fill="#07060c"/>
+    <circle cx="-10" cy="-8" r="3" fill="#ff3d81"/><circle cx="10" cy="-8" r="3" fill="#ff3d81"/><circle cx="-10" cy="9" r="3" fill="#ff3d81"/><circle cx="10" cy="9" r="3" fill="#ff3d81"/></g></svg>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header class="nav">
+    <a href="#top" class="nav__logo">J<span>M</span></a>
+    <nav class="nav__links">
+      <a href="#about">About</a>
+      <a href="#birthday">Birthday</a>
+      <a href="#skills">Skills</a>
+      <a href="#journey">Journey</a>
+      <a href="#projects">Projects</a>
+      <button class="nav__cta js-download" data-cursor="Save PDF">Download CV</button>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <div class="hero__text">
+        <p class="eyebrow">✦ Curriculum Vitae · 2026</p>
+        <h1 class="hero__name">Jannos Anthon<br /><em>Mastelero</em></h1>
+        <p class="hero__fullname">Jannos Anthon Y. Mastelero</p>
+        <p class="hero__role"><span id="typed"></span><span class="caret">|</span></p>
+        <div class="hero__actions">
+          <a href="#projects" class="btn btn--gold magnetic" data-cursor="Ride">Ride my projects</a>
+          <button class="btn btn--outline magnetic js-download" data-cursor="Save PDF">Download CV ↓</button>
+        </div>
+      </div>
+
+      <!-- Rotating circular badge -->
+      <div class="badge" aria-hidden="true">
+        <svg viewBox="0 0 200 200" class="badge__ring">
+          <defs><path id="circle" d="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0" /></defs>
+          <text><textPath href="#circle" textLength="500" lengthAdjust="spacing">AVAILABLE FOR WORK • OPEN TO LEARN • AVAILABLE FOR WORK • </textPath></text>
+        </svg>
+        <div class="badge__core">
+          <img src="photo.jpg" alt="Photo of Jannos Anthon Y. Mastelero"
+ />
+        </div>
+      </div>
+      <div class="rails" aria-hidden="true"></div>
+    </section>
+
+    <!-- ===== MARQUEE ===== -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>HTML</span><span>CSS</span><span>JavaScript</span><span>UI Design</span>
+        <span>HTML</span><span>CSS</span><span>JavaScript</span><span>UI Design</span>
+      </div>
+    </div>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about" class="section">
+      <h2 class="section__title"><small>01</small> About <em>me</em></h2>
+      <div class="bento">
+        <article class="card card--about reveal">
+          <h3>Who am I?</h3>
+          <p>
+            I'm Jannos Mastelero, a curious and hardworking student from Lopez, Culo,
+            Molave, Zamboanga del Sur. I love turning ideas into elegant, colorful
+            and functional websites, solving problems with code and learning new
+            tools every week.
+          </p>
+        </article>
+
+        <article class="card card--stat reveal">
+          <strong data-count="2">0</strong>
+          <span>Projects built</span>
+        </article>
+
+        <article class="card card--stat card--rose reveal">
+          <strong data-count="99">0</strong>
+          <span>% Effort</span>
+        </article>
+
+        <article class="card card--info reveal">
+          <h3>Quick facts</h3>
+          <ul>
+            <li><b>Location</b> Lopez, Culo, Molave, Zamboanga del Sur</li>
+            <li><b>Education</b> University of Northwestern Mindanao</li>
+            <li><b>Birthday</b> November 22, 2006</li>
+            <li><b>Languages</b> English, Filipino, Bisaya</li>
+            <li><b>Goal</b> Become a full-stack developer</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== BIRTHDAY ===== -->
+    <section id="birthday" class="section">
+      <h2 class="section__title"><small>02</small> My <em>birthday</em></h2>
+      <article class="birthday reveal">
+        <!-- Big date badge -->
+        <div class="birthday__date">
+          <span class="birthday__month">November</span>
+          <strong class="birthday__day">22</strong>
+          <span class="birthday__year">2006</span>
+        </div>
+
+        <div class="birthday__info">
+          <p class="eyebrow">Born on a Wednesday</p>
+          <h3><span id="age">20</span> years old</h3>
+          <p class="birthday__text">
+            Every November 22 is my favorite day of the year, a fresh start and
+            another chance to learn, build and grow.
+          </p>
+
+          <!-- Live countdown to the next birthday (filled by script.js) -->
+          <p class="countdown__label" id="countdown-label">Next birthday in</p>
+          <div class="countdown" id="countdown">
+            <div><strong id="cd-days">0</strong><span>Days</span></div>
+            <div><strong id="cd-hours">0</strong><span>Hours</span></div>
+            <div><strong id="cd-mins">0</strong><span>Mins</span></div>
+            <div><strong id="cd-secs">0</strong><span>Secs</span></div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section id="skills" class="section">
+      <h2 class="section__title"><small>03</small> My <em>skills</em></h2>
+      <!-- Technical skills, shown as big words -->
+      <p class="words reveal">
+        <span>HTML</span><span>CSS</span><span>JavaScript</span>
+        <span>UI Design</span>
+      </p>
+      <!-- Personal skills, shown as small tags -->
+      <div class="chips reveal">
+        <span>Problem solving</span><span>Teamwork</span><span>Creativity</span>
+        <span>Time management</span><span>Fast learner</span>
+      </div>
+    </section>
+
+    <!-- ===== JOURNEY ===== -->
+    <section id="journey" class="section">
+      <h2 class="section__title"><small>04</small> My <em>journey</em></h2>
+      <ol class="timeline">
+        <li class="timeline__item reveal">
+          <time>2026</time>
+          <h3>Final Exam Project</h3>
+          <p>Designed and deployed a personal CV, an interactive Rock Paper Scissors game and a working calculator.</p>
+        </li>
+        <li class="timeline__item reveal">
+          <time>2025 - Present</time>
+          <h3>University of Northwestern Mindanao</h3>
+          <p>College student learning web development and programming.</p>
+        </li>
+        <li class="timeline__item reveal">
+          <time>2019 - 2025</time>
+          <h3>Secondary</h3>
+          <ul class="sub">
+            <li><b>Senior High School (2023 - 2025)</b> Studied at Molave Vocational Technical School (MVTS), Molave, Zamboanga del Sur</li>
+            <li><b>Junior High School (2019 - 2023)</b> Studied at Molave Vocational Technical School (MVTS), Molave, Zamboanga del Sur</li>
+          </ul>
+        </li>
+        <li class="timeline__item reveal">
+          <time>2013 - 2019</time>
+          <h3>Primary</h3>
+          <p>Studied at Molave Regional Pilot School (MRPS) Training Center, Molave, Zamboanga del Sur</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ===== 3D LOOP ===== -->
+    <section class="section loop-station" aria-label="3D roller coaster loop">
+      <h2 class="section__title">Loop the <em>loop</em></h2>
+      <div class="loop" id="loop" data-cursor="Launch">
+        <div class="world" id="world"><div class="orbit"><div class="cartbox"><b></b><b></b><b></b></div></div></div>
+      </div>
+      <p class="station-note">Tap the loop to launch the cart.</p>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section id="projects" class="section">
+      <h2 class="section__title"><small>05</small> Ride my <em>projects</em></h2>
+      <p class="station-note reveal">Pick a ride and hop in. Each project lives in its own GitHub repository and opens live, full screen, in a new tab.</p>
+      <article class="project reveal">
+        <div class="project__preview" aria-hidden="true"><span>✊</span><span>✋</span><span>✌️</span></div>
+        <div class="project__body">
+          <p class="eyebrow">Ride 1 · Interactive game</p>
+          <h3>Rock Paper Scissors</h3>
+          <p>Play against the computer, track your score and chase your best win streak. Built with HTML, CSS and vanilla JavaScript, with sound effects.</p>
+          <ul class="project__tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Sound FX</li></ul>
+          <div class="project__actions">
+            <a class="btn btn--gold magnetic js-ride" href="https://jannosanthonmastelero-sudo.github.io/rock-paper-scissors/" target="_blank" rel="opener">Play game ▶</a>
+            <a class="btn btn--outline magnetic" href="https://github.com/jannosanthonmastelero-sudo/rock-paper-scissors" target="_blank" rel="noopener">View code ⌥</a>
+          </div>
+        </div>
+      </article>
+      <article class="project reveal">
+        <div class="project__preview" aria-hidden="true"><span>🧮</span><span>➕</span><span>✖️</span></div>
+        <div class="project__body">
+          <p class="eyebrow">Ride 2 · Everyday tool</p>
+          <h3>Calculator</h3>
+          <p>A 3D-key calculator with chained operations, percent, sign flip, backspace and full keyboard support. No eval: every step is calculated by hand-written logic.</p>
+          <ul class="project__tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Keyboard</li></ul>
+          <div class="project__actions">
+            <a class="btn btn--gold magnetic js-ride" href="https://jannosanthonmastelero-sudo.github.io/calculator/" target="_blank" rel="opener">Open calculator ▶</a>
+            <a class="btn btn--outline magnetic" href="https://github.com/jannosanthonmastelero-sudo/calculator" target="_blank" rel="noopener">View code ⌥</a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="section contact">
+      <h2 class="contact__big">Let's create<br />something <em>extraordinary.</em></h2>
+      <div class="contact__links">
+        <a href="https://mail.google.com/mail/u/0/#inbox?compose=new" target="_blank" rel="noopener">jannosanthon.mastelero@nmsc.edu.ph</a>
+        <a href="tel:+639977842077">0997 784 2077</a>
+        <a href="https://github.com/jannosanthonmastelero-sudo" target="_blank" rel="noopener">github.com/jannosanthonmastelero-sudo</a>
+      </div>
+      <button class="btn btn--gold magnetic js-download" data-cursor="Save PDF">Download my CV ↓</button>
+    </section>
+  </main>
+
+  <footer class="footer">© 2026 Jannos Anthon Y. Mastelero · Designed &amp; coded with care.</footer>
+
+  <script src="sfx.js" defer></script>
+  <script src="script.js" defer></script>
+  <script src="cursor.js" defer></script>
+</body>
+</html>
